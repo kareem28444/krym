@@ -1261,6 +1261,13 @@
                     "required": false
                 }
             ]
+        },
+        {
+            "key": "137fa895-ff5c-4bf9-ab75-78dbbadf5c15",
+            "title": "منتجات تسوق",
+            "icon": "sicon-store",
+            "path": "home.shoping",
+            "fields": []
         }
     ],
     "support_url": null,
