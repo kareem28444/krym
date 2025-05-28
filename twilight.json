@@ -1023,6 +1023,13 @@
                     "maxLength": 30
                 }
             ]
+        },
+        {
+            "key": "875648b0-9c77-43e8-8618-d035779fe7ff",
+            "title": "الهيدر",
+            "icon": "sicon-store",
+            "path": "home.header",
+            "fields": []
         }
     ],
     "support_url": null,
