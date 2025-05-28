@@ -1098,6 +1098,63 @@
                     "icon": "sicon-format-fill",
                     "value": "#004956",
                     "required": false
+                },
+                {
+                    "id": "collection",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "Collection",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "collection.header_section",
+                            "type": "string",
+                            "format": "image",
+                            "label": "Image 1",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
+                            "id": "collection.header_section_main_text",
+                            "type": "string",
+                            "format": "text",
+                            "label": "String 3",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        },
+                        {
+                            "id": "collection.header_section_sub_section",
+                            "type": "string",
+                            "format": "text",
+                            "label": "String 4",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        }
+                    ],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": "4"
                 }
             ]
         }
