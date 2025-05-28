@@ -7,13 +7,48 @@
             <p>{{ component.header_sub_text }}</p>
             <button style="background: {{ component.header_button_color }}">{{ component.header_button_string }}</button>
         </div>
-    </div>
+        
+        
+
+
+    </div> 
+     <div class="cards-wrapper" style="
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    position: relative;
+    top: -60px;
+    z-index: 5;
+    direction: rtl;
+    padding: 0 20px;">
+  
+    {% for item in component.collection %}
+      <div class="card" style="
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        background: white;
+        padding: 20px;
+
+        width: 30%;
+        min-width: 250px;
+        max-width: 300px;">
+  
+        <!-- الأيقونة -->
+        <img src="{{ item.header_section }}" alt="icon" style="width: 50px; height: 50px;">
+  
+        <!-- النصوص -->
+        <div class="text" style="text-align: right;">
+          <h4 style="margin: 0 0 5px; font-size: 16px;">{{ item.header_section_main_text }}</h4>
+          <p style="margin: 0; font-size: 14px; color: #666;">{{ item.header_section_sub_section }}</p>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+  
 </section>
-
-
-
-
-
+  <!-- بطاقات تحت الصورة -->
 
 
 {{component}}
