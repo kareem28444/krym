@@ -1029,7 +1029,77 @@
             "title": "الهيدر",
             "icon": "sicon-store",
             "path": "home.header",
-            "fields": []
+            "fields": [
+                {
+                    "id": "header_image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "Image",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "e.g. https://hostname.com/image.png",
+                    "icon": "sicon-image",
+                    "value": null,
+                    "required": false
+                },
+                {
+                    "id": "header_main_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "String",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "ميزي طفلك بمظهر فريد",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "header_sub_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "String 1",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "متجر سلة يوفر لك كل ماتحتاجه من ملابس لأطفالك بالإضافة إلى أفضل التحفيضات على المنتجات , تسوقي الان واستمتعي بكل التخفيضات على المنتجات",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "header_button_string",
+                    "type": "string",
+                    "format": "text",
+                    "label": "String 2",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "تسوقي الان",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "header_button_color",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "Color",
+                    "description": null,
+                    "labelHTML": null,
+                    "icon": "sicon-format-fill",
+                    "value": "#004956",
+                    "required": false
+                }
+            ]
         }
     ],
     "support_url": null,
