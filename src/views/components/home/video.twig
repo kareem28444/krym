@@ -1,0 +1,78 @@
+<section>
+    <div class="cntainer-media" style="position: relative;">
+      {% if component.video_switch %}
+        <!-- صورة البوستر -->
+        <img id="videoPoster" src="{{ component.video_image }}" alt="بوستر الفيديو" style="width: 100%; display: block;">
+  
+        <!-- الفيديو -->
+        <video id="customVideo" style="width: 100%; display: none;">
+          <source src="{{ component.video_url }}" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+  
+        <!-- زر التشغيل/الإيقاف -->
+        <button id="playPauseBtn" style="
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          width: 80px;
+          height: 80px;
+          border-radius: 50%;
+          background: rgba(0, 0, 0, 0.4);
+          border: none;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          z-index: 3;
+        ">
+          <!-- أيقونة التشغيل -->
+          <svg id="playPauseIcon" width="30" height="30" viewBox="0 0 24 24" fill="#d63384" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+      {% else %}
+        <img src="{{ component.video_image }}" alt="صورة بديلة">
+      {% endif %}
+    </div>
+  
+    <div class="container-content">
+      <h1>{{component.main_text}}</h1>
+      <p>{{component.sub_text}}</p>
+      <button class="text-white" style="background:{{component.video_btn_color}}">{{component.video_btn_text}}</button>
+    </div>
+  </section>
+  
+  <!-- سكريبت التشغيل/الإيقاف -->
+  <script>
+    const video = document.getElementById('customVideo');
+    const poster = document.getElementById('videoPoster');
+    const btn = document.getElementById('playPauseBtn');
+    const icon = document.getElementById('playPauseIcon');
+  
+    btn.addEventListener('click', () => {
+      if (video.paused) {
+        // أول مرة: أخفي البوستر وأعرض الفيديو
+        poster.style.display = 'none';
+        video.style.display = 'block';
+        video.play();
+  
+        // غير الأيقونة إلى "إيقاف مؤقت"
+        icon.innerHTML = '<path d="M6 4h4v16H6zm8 0h4v16h-4z"/>';
+      } else {
+        video.pause();
+  
+        // رجع الأيقونة إلى "تشغيل"
+        icon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+      }
+    });
+  </script>
+  
+
+
+
+
+
+
+{{component}}
