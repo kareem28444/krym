@@ -1157,6 +1157,13 @@
                     "maxLength": "4"
                 }
             ]
+        },
+        {
+            "key": "b36fa7f5-eec4-4aa6-9593-a8ae48f3bfa6",
+            "title": "الفيديو",
+            "icon": "sicon-store",
+            "path": "home.video",
+            "fields": []
         }
     ],
     "support_url": null,
