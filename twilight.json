@@ -1165,6 +1165,18 @@
             "path": "home.video",
             "fields": [
                 {
+                    "id": "video_switch",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "Switch",
+                    "description": null,
+                    "labelHTML": null,
+                    "icon": "sicon-toggle-off",
+                    "value": true,
+                    "selected": true,
+                    "required": false
+                },
+                {
                     "id": "video_image",
                     "type": "string",
                     "format": "image",
