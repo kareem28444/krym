@@ -1157,6 +1157,98 @@
                     "maxLength": "4"
                 }
             ]
+        },
+        {
+            "key": "b36fa7f5-eec4-4aa6-9593-a8ae48f3bfa6",
+            "title": "الفيديو",
+            "icon": "sicon-store",
+            "path": "home.video",
+            "fields": [
+                {
+                    "id": "video_image",
+                    "type": "string",
+                    "format": "image",
+                    "label": "Image",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "e.g. https://hostname.com/image.png",
+                    "icon": "sicon-image",
+                    "value": null,
+                    "required": false
+                },
+                {
+                    "id": "video_url",
+                    "type": "string",
+                    "format": "url",
+                    "inputType": "url",
+                    "label": "URL",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "e.g. https://salla.sa",
+                    "icon": "sicon-link",
+                    "value": null,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "500"
+                },
+                {
+                    "id": "video_main_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الرئيسي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "اخلقي أوقات مرحة مع طفلك",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "video_sub_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الفرعي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "اكتشفوا طقم الملابس المثالي لك ولطفلك مع تشكيلتنا المميزة . انغمسوا في أناقة متجانسة وأناقة مشتركة، حيث يمكن للأم والطفل أن يتألقا معًا في أحدث صيحات الموضة. استمتعوا بتجربة تسوق ممتعة ومريحة",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "video_btn_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "String",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "تسوقي الان",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "video_btn_color",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "Color",
+                    "description": null,
+                    "labelHTML": null,
+                    "icon": "sicon-format-fill",
+                    "value": "#004956",
+                    "required": false
+                }
+            ]
         }
     ],
     "support_url": null,
