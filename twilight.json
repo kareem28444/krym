@@ -1404,6 +1404,18 @@
                     "icon": "sicon-list-add",
                     "fields": [
                         {
+                            "id": "testimonial_collection.testimonial_collection_image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "Image",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
                             "id": "testimonial_collection.testimonial_collection_name",
                             "type": "string",
                             "format": "text",
