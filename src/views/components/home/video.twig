@@ -1,84 +1,70 @@
-<section style="padding: 60px 0; background-color: #f8f9fa;">
-    <div class="container" style="max-width: 1200px; margin: auto; padding: 0 20px;">
-      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px; justify-content: space-between;">
-        
-        <!-- المحتوى النصي على اليسار -->
-       
-  
-        <!-- الصورة/الفيديو على اليمين -->
-        <div class="cntainer-media" style="position: relative; flex: 1 1 500px; min-width: 300px; border-radius: 20px; overflow: hidden; box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);">
-          {% if component.video_switch %}
-            <img id="videoPoster" src="{{ component.video_image }}" alt="بوستر الفيديو" style="width: 100%; display: block; object-fit: cover;">
-  
-            <video id="customVideo" style="width: 100%; display: none; border-radius: 20px;">
-              <source src="{{ component.video_url }}" type="video/mp4">
-              متصفحك لا يدعم تشغيل الفيديو.
-            </video>
-  
-            <button id="playPauseBtn" style="
-              position: absolute;
-              top: 50%;
-              left: 50%;
-              transform: translate(-50%, -50%);
-              width: 80px;
-              height: 80px;
-              border-radius: 50%;
-              background: rgba(0, 0, 0, 0.4);
-              border: none;
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              cursor: pointer;
-              z-index: 3;
-              transition: background 0.3s ease;
-            " onmouseover="this.style.background='rgba(0, 0, 0, 0.6)'" onmouseout="this.style.background='rgba(0, 0, 0, 0.4)'">
-              <svg id="playPauseIcon" width="30" height="30" viewBox="0 0 24 24" fill="#d63384" xmlns="http://www.w3.org/2000/svg">
-                <path d="M8 5v14l11-7z"/>
-              </svg>
-            </button>
-          {% else %}
-            <img src="{{ component.video_image }}" alt="صورة بديلة" style="width: 100%; border-radius: 20px;">
-          {% endif %}
-        </div>
+<section class="section-video">
+  <div class="cntainer-media" style="position: relative;">
+    {% if component.video_switch %}
+
+      <img id="videoPoster" src="{{ component.video_image }}" alt="بوستر الفيديو" style="width: 100%; display: block;">
 
 
-        <div class="container-content" style="flex: 1 1 500px; min-width: 300px;">
-            <h1 style="font-size: 2.5rem; color: #212529; margin-bottom: 15px;">{{ component.video_main_text }}</h1>
-            <p style="font-size: 1.1rem; color: #6c757d; margin-bottom: 25px;">{{ component.video_sub_text }}</p>
-            <button style="
-              background-color: {{ component.video_btn_color }};
-              color: white;
-              border: none;
-              padding: 12px 30px;
-              border-radius: 50px;
-              font-size: 1rem;
-              cursor: pointer;
-              transition: background 0.3s ease;
-            " onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
-              {{ component.video_btn_text }}
-            </button>
-          </div>
-  
-      </div>
-    </div>
-  </section>
-  
-  <script>
-    const video = document.getElementById('customVideo');
-    const poster = document.getElementById('videoPoster');
-    const btn = document.getElementById('playPauseBtn');
-    const icon = document.getElementById('playPauseIcon');
-  
-    btn.addEventListener('click', () => {
-      if (video.paused) {
-        poster.style.display = 'none';
-        video.style.display = 'block';
-        video.play();
-        icon.innerHTML = '<path d="M6 4h4v16H6zm8 0h4v16h-4z"/>'; // أيقونة إيقاف مؤقت
-      } else {
-        video.pause();
-        icon.innerHTML = '<path d="M8 5v14l11-7z"/>'; // أيقونة تشغيل
-      }
-    });
-  </script>
-  
+      <video id="customVideo" style="width: 100%; display: none;">
+        <source src="{{ component.video_url }}" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+
+
+      <button id="playPauseBtn" style="
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.4);
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 3;
+      ">
+
+        <svg id="playPauseIcon" width="30" height="30" viewBox="0 0 24 24" fill="#d63384" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 5v14l11-7z"/>
+        </svg>
+      </button>
+    {% else %}
+      <img src="{{ component.video_image }}" alt="صورة بديلة">
+    {% endif %}
+  </div>
+
+  <div class="container-content">
+    <h1>{{component.video_main_text}}</h1>
+    <p>{{component.video_sub_text}}</p>
+    <button class="text-white" style="background:{{component.video_btn_color}}">{{component.video_btn_text}}</button>
+  </div>
+</section>
+
+<!-- سكريبت التشغيل/الإيقاف -->
+<script>
+  const video = document.getElementById('customVideo');
+  const poster = document.getElementById('videoPoster');
+  const btn = document.getElementById('playPauseBtn');
+  const icon = document.getElementById('playPauseIcon');
+
+  btn.addEventListener('click', () => {
+    if (video.paused) {
+
+      poster.style.display = 'none';
+      video.style.display = 'block';
+      video.play();
+
+
+      icon.innerHTML = '<path d="M6 4h4v16H6zm8 0h4v16h-4z"/>';
+    } else {
+      video.pause();
+
+
+      icon.innerHTML = '<path d="M8 5v14l11-7z"/>';
+    }
+  });
+</script>

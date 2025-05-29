@@ -1,7 +1,6 @@
 /*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/.pnpm/css-loader@6.11.0_webpack@5.98.0/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[1].use[1]!./node_modules/.pnpm/postcss-loader@7.3.4_postcs_4b6991251e01532d1de1b949ae4ce16c/node_modules/postcss-loader/dist/cjs.js!./node_modules/.pnpm/sass-loader@13.3.3_sass@1.85.1_webpack@5.98.0/node_modules/sass-loader/dist/cjs.js!./src/assets/styles/app.scss ***!
   \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
-@charset "UTF-8";
 /*
  * IMPORTANT NOTE: Theme based on Tailwindcss but for the purpose of simplifing the DOM we use
  * tailwind classes with @apply directive in the SCSS files
@@ -6202,11 +6201,8 @@ input[type=radio].sr-only:checked ~ div.landing-page > header:before {
   position: relative;
   width: 100%;
   height: 100vh;
-  /* استخدام ارتفاع viewport */
   min-height: 500px;
-  /* حد أدنى للارتفاع */
   max-height: 800px;
-  /* حد أقصى للارتفاع */
   overflow: hidden;
 }
 .hero-image {
@@ -6236,20 +6232,17 @@ input[type=radio].sr-only:checked ~ div.landing-page > header:before {
 }
 .header-content h1 {
   font-size: max(1.8rem, min(5vw, 2.5rem));
-  /* حجم خط متجاوب */
   margin-bottom: 15px;
   font-weight: bold;
 }
 .header-content p {
   font-size: max(1rem, min(2.5vw, 1.2rem));
-  /* حجم خط متجاوب */
   margin-bottom: 25px;
   line-height: 1.6;
 }
 .header-content button {
   padding: 10px 25px;
   font-size: max(0.9rem, min(2vw, 1rem));
-  /* حجم خط متجاوب */
   color: white;
   border: none;
   border-radius: 5px;
@@ -6261,7 +6254,6 @@ input[type=radio].sr-only:checked ~ div.landing-page > header:before {
   opacity: 0.9;
   transform: translateY(-3px);
 }
-/* وسائط استعلامية لأحجام شاشات مختلفة */
 @media (max-width: 768px) {
   .header-section {
     min-height: 400px;
@@ -6291,7 +6283,6 @@ section .container {
 .cntainer-media {
   border-radius: 0 !important;
 }
-/* إصلاحات السوايبر */
 .mobile-swiper-container {
   width: 100%;
   overflow: hidden;
@@ -6310,7 +6301,6 @@ section .container {
 .mobile-swiper-container .swiper-slide {
   flex-shrink: 0;
 }
-/* تعديلات الهيدر للجوال */
 @media (max-width: 768px) {
   .section-header {
     margin-bottom: 20px !important;
@@ -6364,7 +6354,6 @@ section.py-12.text-right .container {
 section.py-12.text-right .container {
   margin: 0 auto;
 }
-/* ضبط مكان الأسهم */
 .s-slider-v-centered .s-slider-block__title-nav {
   pointer-events: none;
   position: absolute;
@@ -6374,6 +6363,363 @@ section.py-12.text-right .container {
   width: 94%;
   transform: translate(-50%, -50%);
   justify-content: flex-end;
+}
+.container-content {
+  flex: 1;
+  max-width: 50%;
+}
+.container-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #002B25;
+  margin-bottom: 25px;
+}
+.container-content p {
+  width: 90%;
+  font-size: 16px;
+  color: #555555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  padding-right: 10px;
+}
+.container-content button {
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+.cntainer-media {
+  flex: 1;
+  max-width: 50%;
+  height: 528px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.cntainer-media video,
+.cntainer-media img {
+  height: 528px !important;
+}
+.cntainer-media video,
+.cntainer-media img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+@media (max-width: 991px) {
+  .container-content,
+  .cntainer-media {
+    max-width: 100%;
+  }
+  .container-content h1 {
+    font-size: 36px;
+    text-align: center;
+  }
+  .container-content p {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+  }
+  .container-content button {
+    display: block;
+    margin: 0 auto;
+  }
+  .cntainer-media {
+    height: 400px;
+  }
+  .cntainer-media video,
+  .cntainer-media img {
+    height: 400px !important;
+  }
+}
+@media (max-width: 576px) {
+  .container-content h1 {
+    font-size: 28px;
+  }
+  .container-content p {
+    font-size: 14px;
+  }
+  .container-content button {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+  .cntainer-media {
+    height: 300px;
+  }
+  .cntainer-media video,
+  .cntainer-media img {
+    height: 300px !important;
+  }
+}
+.hero-section-wrapper {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+.hero-image {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.hero-content {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  color: white;
+  text-align: right;
+  z-index: 2;
+  max-width: 40%;
+}
+.hero-content h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.hero-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.hero-content button {
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .hero-content {
+    max-width: 90%;
+    right: 50%;
+    transform: translate(50%, -50%);
+    text-align: center;
+  }
+  .hero-content h1 {
+    font-size: 24px;
+  }
+  .hero-content p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 480px) {
+  .hero-section {
+    height: 400px;
+  }
+  .hero-content h1 {
+    font-size: 20px;
+  }
+  .hero-content p {
+    font-size: 13px;
+  }
+  .hero-content button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+.header-section-wrapper {
+  padding: 0;
+  width: 100%;
+  position: relative;
+}
+.header-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 500px;
+  max-height: 800px;
+  overflow: hidden;
+}
+.hero-image {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.header-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+.header-content {
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  text-align: center;
+  color: white;
+  width: 90%;
+  max-width: 800px;
+  padding: 0 20px;
+}
+.header-content h1 {
+  font-size: max(1.8rem, min(5vw, 2.5rem));
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+.header-content p {
+  font-size: max(1rem, min(2.5vw, 1.2rem));
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+.header-content button {
+  padding: 10px 25px;
+  font-size: max(0.9rem, min(2vw, 1rem));
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #ff6b6b;
+  transition: all 0.3s ease;
+}
+.header-content button:hover {
+  opacity: 0.9;
+  transform: translateY(-3px);
+}
+@media (max-width: 768px) {
+  .header-section {
+    min-height: 400px;
+  }
+  .header-content {
+    width: 95%;
+  }
+}
+@media (max-width: 480px) {
+  .header-section {
+    min-height: 350px;
+  }
+  .header-content h1 {
+    margin-bottom: 10px;
+  }
+  .header-content p {
+    margin-bottom: 20px;
+  }
+  .header-content button {
+    padding: 8px 20px;
+  }
+}
+.section-video {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 75px;
+  padding: 50px 20px;
+  background-color: #fff;
+  flex-wrap: wrap;
+}
+.container-content {
+  flex: 1;
+  max-width: 50%;
+}
+.container-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  color: #002B25;
+  margin-bottom: 25px;
+}
+.container-content p {
+  width: 90%;
+  font-size: 16px;
+  color: #555555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  padding-right: 10px;
+}
+.container-content button {
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+.cntainer-media {
+  flex: 1;
+  max-width: 50%;
+  height: 528px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.cntainer-media video,
+.cntainer-media img {
+  height: 528px !important;
+}
+.cntainer-media video,
+.cntainer-media img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+@media (max-width: 991px) {
+  .section-video {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+  .container-content,
+  .cntainer-media {
+    max-width: 100%;
+  }
+  .container-content h1 {
+    font-size: 36px;
+    text-align: center;
+  }
+  .container-content p {
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+  }
+  .container-content button {
+    display: block;
+    margin: 0 auto;
+  }
+  .cntainer-media {
+    height: 400px;
+  }
+  .cntainer-media video,
+  .cntainer-media img {
+    height: 400px !important;
+  }
+}
+@media (max-width: 576px) {
+  .container-content h1 {
+    font-size: 28px;
+  }
+  .container-content p {
+    font-size: 14px;
+  }
+  .container-content button {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+  .cntainer-media {
+    height: 300px;
+  }
+  .cntainer-media video,
+  .cntainer-media img {
+    height: 300px !important;
+  }
 }
 body.mm-ocd-opened,
 body.modal-is-open,
