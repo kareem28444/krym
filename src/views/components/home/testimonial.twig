@@ -1,40 +1,79 @@
-{{component}}
-
-
-
-<!-- Basic Salla Slider component Usage -->
-<salla-slider id="thumbs" show-controls="true" type="thumbs" slider-config='{
-    "slidesPerView": 3,
-    "spaceBetween": 30,
-    "centeredSlides": true,
-    "loop": true,
-    "breakpoints": {
-      "320": {
-        "slidesPerView": 1,
-        "spaceBetween": 20
-      },
-      "480": {
-        "slidesPerView": 1,
-        "spaceBetween": 20
-      },
-      "640": {
-        "slidesPerView": 2,
-        "spaceBetween": 30
-      },
-      "767": {
-        "slidesPerView": 2,
-        "spaceBetween": 30
-      },
-      "992": {
-        "slidesPerView": 3,
-        "spaceBetween": 40
-      }
-    }
-  }'>
-    <div slot="items">
-      <img src="https://picsum.photos/600/400?">
-      <img src="https://picsum.photos/600/400?">
-      <img src="https://picsum.photos/600/400?">
-      <img src="https://picsum.photos/600/400?">
+<section class="py-12 text-right bg-[#F8FFFE]">
+    <div class="container mx-auto px-4">
+      <!-- العنوان والأسهم -->
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between mb-10 gap-4">
+        <div class="w-full lg:w-auto text-right">
+          <h3 class="text-2xl sm:text-3xl font-bold mb-2">
+            {{ component.testimonial_main_text }}
+          </h3>
+          <p class="text-gray-600 text-sm sm:text-base">
+            {{ component.testimonial_sub_text }}
+          </p>
+        </div>
+      </div>
+  
+      <!-- السلايدر -->
+      <salla-slider
+        id="thumbs"
+        show-controls="true"
+        type="thumbs"
+        slider-config='{
+          "loop": true,
+          "slidesPerView": 3,
+          "spaceBetween": 30,
+          "centeredSlides": true,
+          "breakpoints": {
+            "320": {
+              "slidesPerView": 1,
+              "spaceBetween": 20
+            },
+            "480": {
+              "slidesPerView": 1,
+              "spaceBetween": 20
+            },
+            "640": {
+              "slidesPerView": 2,
+              "spaceBetween": 20
+            },
+            "768": {
+              "slidesPerView": 2,
+              "spaceBetween": 30
+            },
+            "1024": {
+              "slidesPerView": 3,
+              "spaceBetween": 30
+            }
+          }
+        }'
+      >
+        <div slot="items">
+          {% for testimonial_item in component.testimonial_collection %}
+              <div>
+                  <div class="bg-white rounded-lg shadow-md p-6 mx-2 h-full">
+                      <div class="flex items-center gap-4 mb-4">
+                      <img
+                          src="{{ testimonial_item.testimonial_collection_image }}"
+                          alt="{{ testimonial_item.testimonial_collection_name }}"
+                          class="w-12 h-12 rounded-full object-cover"
+                      />
+                      <div>
+                          <h4 class="font-bold text-base">
+                          {{ testimonial_item.testimonial_collection_name }}
+                          </h4>
+                          <p class="text-sm text-gray-500">
+                          {{ testimonial_item.testimonial_collection_job }}
+                          </p>
+                          <div class="text-yellow-400 text-sm mt-1">★★★★★</div>
+                      </div>
+                      </div>
+                      <p class="text-gray-700 leading-relaxed text-sm">
+                      {{ testimonial_item.testimonial_collection_opinion }}
+                      </p>
+                  </div>
+              </div>
+          {% endfor %}
+        </div>
+      </salla-slider>
     </div>
-  </salla-slider>
+  </section>
+  
