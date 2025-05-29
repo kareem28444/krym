@@ -1267,7 +1267,95 @@
             "title": "منتجات تسوق",
             "icon": "sicon-store",
             "path": "home.shoping",
-            "fields": []
+            "fields": [
+                {
+                    "id": "shoping_main_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الرئيسي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "shoping_sub_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الفرعي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "shoping_button",
+                    "type": "string",
+                    "format": "text",
+                    "label": "زر عرض الكل",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "عرض الكل  >",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "shoping_collection",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "Collection",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "shoping_collection.shping_collection_image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصوره",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
+                            "id": "shoping_collection.shoping_collection_text",
+                            "type": "string",
+                            "format": "text",
+                            "label": "نص الصورة",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        }
+                    ],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": 5
+                }
+            ]
         }
     ],
     "support_url": null,
