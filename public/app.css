@@ -957,6 +957,10 @@ textarea.s-input{height:6rem}
 .s-block--testimonials.s-advertisement-content{padding:0px}
 @media (min-width: 1024px){
 .s-block--testimonials.s-advertisement-content{padding-left:0.625rem;padding-right:0.625rem}}
+section .s-advertisement-content {
+  max-width: 100%;
+  padding: 0;
+}
 .s-advertisement-content-main{flex:1 1 0%;text-align:center;font-size:0.875rem;line-height:1.25rem;font-weight:700}
 .s-advertisement-content-icon{display:inline-block;vertical-align:middle;font-size:1rem;line-height:1.5rem}
 .s-advertisement-content-icon:where([dir="ltr"], [dir="ltr"] *){margin-right:0.5rem}
@@ -3136,6 +3140,10 @@ input[type=radio].sr-only:checked ~ div.s-reviews-testimonial__icon svg {
 .s-block--testimonials.s-reviews-summary-wrapper{padding:0px}
 @media (min-width: 1024px){
 .s-block--testimonials.s-reviews-summary-wrapper{padding-left:0.625rem;padding-right:0.625rem}}
+section .s-reviews-summary-wrapper {
+  max-width: 100%;
+  padding: 0;
+}
 @media (min-width: 640px){
 .s-reviews-summary-wrapper{display:flex}}
 .s-reviews-summary-header{margin-bottom:0.5rem;display:flex;align-items:center;gap:1rem}
@@ -5625,6 +5633,10 @@ model-viewer[style*=width]:before{display:none}
 .s-block--testimonials.s-comments-product .s-comments-container{padding:0px}
 @media (min-width: 1024px){
 .s-block--testimonials.s-comments-product .s-comments-container{padding-left:0.625rem;padding-right:0.625rem}}
+section .s-comments-product .s-comments-container {
+  max-width: 100%;
+  padding: 0;
+}
 .share-btns-list{position:absolute;top:3rem;z-index:10;display:flex;flex-direction:column;align-items:center;overflow:hidden;border-radius:1.5rem;--tw-bg-opacity:1;background-color:rgba(255, 255, 255, 1);background-color:rgba(255, 255, 255, var(--tw-bg-opacity, 1));opacity:0;--tw-shadow:0px 3px 6px rgba(0,0,0,0.16078);--tw-shadow-colored:0px 3px 6px var(--tw-shadow-color);box-shadow:0 0 rgba(0,0,0,0), 0 0 rgba(0,0,0,0), 0px 3px 6px rgba(0,0,0,0.16078);box-shadow:var(--tw-ring-offset-shadow, 0 0 rgba(0,0,0,0)), var(--tw-ring-shadow, 0 0 rgba(0,0,0,0)), var(--tw-shadow)}
 input[type=radio].sr-only div.share-btns-list {
   transition: all 0.3s;
@@ -6231,6 +6243,13 @@ input[type=radio].sr-only:checked ~ div.landing-page > header:before {
   .header-content button {
     padding: 8px 20px;
   }
+}
+section .container {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+.cntainer-media {
+  border-radius: 0 !important;
 }
 body.mm-ocd-opened,
 body.modal-is-open,
