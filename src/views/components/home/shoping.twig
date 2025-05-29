@@ -1,0 +1,42 @@
+<section style="direction: rtl; padding: 40px 20px; background: transparent;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+        <div>
+          <h2 style="font-size: 22px; font-weight: bold; color: #1e1e1e;">{{ component.shoping_main_text }}</h2>
+          <p style="color: #666;">{{ component.shoping_sub_text }}</p>
+        </div>
+        <button style="background: none; border: none; color: #0ba5e9; font-weight: bold; font-size: 14px; cursor: pointer;">
+            {{ component.shoping_button }}
+        </button>
+      </div>
+  
+      <!-- البطاقات -->
+      <div style="
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+      ">
+        {% for shoping_item in component.shoping_collection %}
+          <div style="
+            flex: 1;
+            max-width: 220px;
+            text-align: center;
+            background: transparent;
+            border-radius: 12px;
+            overflow: hidden;
+          ">
+            <img src="{{ shoping_item.shping_collection_image }}" alt="category" style="
+              width: 100%;
+              height: auto;
+              object-fit: cover;
+              border-radius: 12px;
+            ">
+            <h3 style="margin-top: 10px; font-size: 16px; color: #0ba5e9;">
+              {{ shoping_item.shoping_collection_text }}
+            </h3>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  
