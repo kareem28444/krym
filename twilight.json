@@ -1356,6 +1356,13 @@
                     "maxLength": 5
                 }
             ]
+        },
+        {
+            "key": "3cd23676-a196-4fac-8d38-1755f4d3a3f3",
+            "title": "اراء العملاء",
+            "icon": "sicon-store",
+            "path": "home.testimonial",
+            "fields": []
         }
     ],
     "support_url": null,
