@@ -1,42 +1,113 @@
 <section style="direction: rtl; padding: 40px 20px; background: transparent;">
     <div style="max-width: 1200px; margin: 0 auto;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
-        <div>
-          <h2 style="font-size: 22px; font-weight: bold; color: #1e1e1e;">{{ component.shoping_main_text }}</h2>
-          <p style="color: #666;">{{ component.shoping_sub_text }}</p>
+        <!-- Header Section -->
+        <div class="section-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+            <div style="text-align: right;">
+                <h2 style="font-size: 22px; font-weight: bold; color: #1e1e1e; margin: 0;">{{ component.shoping_main_text }}</h2>
+                <p style="color: #666; margin: 5px 0 0;">{{ component.shoping_sub_text }}</p>
+            </div>
+            <button style="background: none; border: none; color: #0ba5e9; font-weight: bold; font-size: 14px; cursor: pointer; margin-right: auto;">
+                {{ component.shoping_button }}
+            </button>
         </div>
-        <button style="background: none; border: none; color: #0ba5e9; font-weight: bold; font-size: 14px; cursor: pointer;">
-            {{ component.shoping_button }}
-        </button>
-      </div>
   
-      <!-- البطاقات -->
-      <div style="
-        display: flex;
-        justify-content: space-between;
-        gap: 20px;
-      ">
-        {% for shoping_item in component.shoping_collection %}
-          <div style="
-            flex: 1;
-            max-width: 220px;
-            text-align: center;
-            background: transparent;
-            border-radius: 12px;
-            overflow: hidden;
-          ">
-            <img src="{{ shoping_item.shping_collection_image }}" alt="category" style="
-              width: 100%;
-              height: auto;
-              object-fit: cover;
-              border-radius: 12px;
-            ">
-            <h3 style="margin-top: 10px; font-size: 16px; color: #0ba5e9;">
-              {{ shoping_item.shoping_collection_text }}
-            </h3>
-          </div>
-        {% endfor %}
-      </div>
+        <!-- Desktop Cards -->
+        <div class="desktop-cards" style="display: flex; justify-content: space-between; gap: 20px;">
+            {% for shoping_item in component.shoping_collection %}
+                <div style="flex: 1; max-width: 220px; text-align: center; background: transparent; border-radius: 12px; overflow: hidden;">
+                    <img src="{{ shoping_item.shping_collection_image }}" alt="category" style="width: 100%; height: auto; object-fit: cover; border-radius: 12px;">
+                    <h3 style="margin-top: 10px; font-size: 16px; color: #0ba5e9;">
+                        {{ shoping_item.shoping_collection_text }}
+                    </h3>
+                </div>
+            {% endfor %}
+        </div>
+        
+        <!-- Mobile Swiper -->
+        <div class="mobile-swiper-container" style="display: none;">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    {% for shoping_item in component.shoping_collection %}
+                    <div class="swiper-slide" style="width: 160px; text-align: center;">
+                        <img src="{{ shoping_item.shping_collection_image }}" alt="category" style="width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; border-radius: 12px;">
+                        <h3 style="margin-top: 10px; font-size: 14px; color: #0ba5e9; line-height: 1.3;">
+                            {{ shoping_item.shoping_collection_text }}
+                        </h3>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
     </div>
-  </section>
-  
+</section>
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+<script>
+// متغير لحفظ نسخة السوايبر
+let swiperInstance = null;
+
+function initSwiper() {
+    if (swiperInstance) {
+        swiperInstance.destroy(true, true);
+        swiperInstance = null;
+    }
+    
+    const swiperEl = document.querySelector('.mobile-swiper-container .swiper');
+    swiperInstance = new Swiper(swiperEl, {
+        slidesPerView: 'auto',
+        spaceBetween: 15,
+        freeMode: true
+    });
+}
+
+function destroySwiper() {
+    if (swiperInstance) {
+        swiperInstance.destroy(true, true);
+        swiperInstance = null;
+    }
+}
+
+function checkScreenSize() {
+    const desktopCards = document.querySelector('.desktop-cards');
+    const mobileSwiperContainer = document.querySelector('.mobile-swiper-container');
+    
+    if (window.innerWidth <= 768) {
+        desktopCards.style.display = 'none';
+        mobileSwiperContainer.style.display = 'block';
+        
+        // تحميل Swiper إذا لم يكن محملاً
+        if (typeof Swiper === 'undefined') {
+            loadSwiper().then(initSwiper);
+        } else {
+            initSwiper();
+        }
+    } else {
+        desktopCards.style.display = 'flex';
+        mobileSwiperContainer.style.display = 'none';
+        destroySwiper();
+    }
+}
+
+function loadSwiper() {
+    return new Promise((resolve) => {
+        if (typeof Swiper === 'undefined') {
+            const script = document.createElement('script');
+            script.src = 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js';
+            script.onload = resolve;
+            document.head.appendChild(script);
+        } else {
+            resolve();
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+    checkScreenSize();
+    window.addEventListener('resize', function() {
+        checkScreenSize();
+    });
+});
+</script>
+

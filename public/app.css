@@ -805,7 +805,6 @@ select{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/
 .text-red-700{--tw-text-opacity:1;color:rgba(185, 28, 28, 1);color:rgba(185, 28, 28, var(--tw-text-opacity, 1))}
 .text-red-800{--tw-text-opacity:1;color:rgba(153, 27, 27, 1);color:rgba(153, 27, 27, var(--tw-text-opacity, 1))}
 .text-white{--tw-text-opacity:1;color:rgba(255, 255, 255, 1);color:rgba(255, 255, 255, var(--tw-text-opacity, 1))}
-.text-\[\#0ba5e9\]{--tw-text-opacity:1;color:rgba(11, 165, 233, 1);color:rgba(11, 165, 233, var(--tw-text-opacity, 1))}
 .underline{text-decoration-line:underline}
 .line-through{text-decoration-line:line-through}
 .\!opacity-50{opacity:0.5 !important}
@@ -6251,6 +6250,49 @@ section .container {
 }
 .cntainer-media {
   border-radius: 0 !important;
+}
+/* إصلاحات السوايبر */
+.mobile-swiper-container {
+  width: 100%;
+  overflow: hidden;
+  padding-bottom: 20px;
+}
+.mobile-swiper-container .swiper {
+  width: 100%;
+  padding: 0 10px;
+}
+.mobile-swiper-container .swiper-wrapper {
+  display: flex;
+}
+.mobile-swiper-container .swiper-slide {
+  width: 160px !important;
+}
+.mobile-swiper-container .swiper-slide {
+  flex-shrink: 0;
+}
+/* تعديلات الهيدر للجوال */
+@media (max-width: 768px) {
+  .section-header {
+    margin-bottom: 20px !important;
+  }
+  .section-header > div {
+    margin-bottom: 10px;
+    width: 84%;
+    text-align: right;
+  }
+  .section-header h2 {
+    font-size: 18px !important;
+    margin: 0 !important;
+  }
+  .section-header p {
+    font-size: 14px !important;
+    margin: 5px 0 0 !important;
+  }
+  .section-header button {
+    font-size: 14px !important;
+    padding: 5px 0 !important;
+    margin-right: auto !important;
+  }
 }
 body.mm-ocd-opened,
 body.modal-is-open,

@@ -110,3 +110,61 @@ section .container {
 .cntainer-media{
     border-radius: 0 !important;
 }
+
+
+
+
+
+
+
+
+/* إصلاحات السوايبر */
+.mobile-swiper-container {
+    width: 100%;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.mobile-swiper-container .swiper {
+    width: 100%;
+    padding: 0 10px;
+}
+
+.mobile-swiper-container .swiper-wrapper {
+    display: flex;
+}
+
+.mobile-swiper-container .swiper-slide {
+    width: 160px !important;
+    flex-shrink: 0;
+}
+
+/* تعديلات الهيدر للجوال */
+@media (max-width: 768px) {
+    .section-header {
+        margin-bottom: 20px !important;
+    }
+
+    .section-header>div {
+        margin-bottom: 10px;
+        width: 84%;
+        text-align: right;
+    }
+
+    .section-header h2 {
+        font-size: 18px !important;
+        margin: 0 !important;
+    }
+
+    .section-header p {
+        font-size: 14px !important;
+        margin: 5px 0 0 !important;
+    }
+
+    .section-header button {
+        font-size: 14px !important;
+        padding: 5px 0 !important;
+        margin-right: auto !important;
+    }
+}
+
