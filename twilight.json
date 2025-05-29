@@ -1362,7 +1362,98 @@
             "title": "اراء العملاء",
             "icon": "sicon-store",
             "path": "home.testimonial",
-            "fields": []
+            "fields": [
+                {
+                    "id": "testimonial_main_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الرئيسي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "testimonial_sub_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الفرعي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "testimonial_collection",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "Collection",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "testimonial_collection.testimonial_collection_name",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الاسم",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        },
+                        {
+                            "id": "testimonial_collection.testimonial_collection_job",
+                            "type": "string",
+                            "format": "text",
+                            "label": "المسمى الوظيفي",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        },
+                        {
+                            "id": "testimonial_collection.testimonial_collection_opinion",
+                            "type": "string",
+                            "format": "text",
+                            "label": "رأي العميل",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": null,
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        }
+                    ],
+                    "value": [],
+                    "minLength": "1",
+                    "maxLength": "12"
+                }
+            ]
         }
     ],
     "support_url": null,
