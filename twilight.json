@@ -1543,6 +1543,13 @@
                     "required": false
                 }
             ]
+        },
+        {
+            "key": "b502b7f3-9b47-4e14-9bbd-d0b686e825a6",
+            "title": "2 - بنر",
+            "icon": "sicon-store",
+            "path": "home.banner2",
+            "fields": []
         }
     ],
     "support_url": null,
