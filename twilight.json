@@ -1549,7 +1549,32 @@
             "title": "2 - بنر",
             "icon": "sicon-store",
             "path": "home.banner2",
-            "fields": []
+            "fields": [
+                {
+                    "id": "banner2_image1",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "e.g. https://hostname.com/image.png",
+                    "icon": "sicon-image",
+                    "value": null,
+                    "required": true
+                },
+                {
+                    "id": "banner2_image2",
+                    "type": "string",
+                    "format": "image",
+                    "label": "صورة",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "e.g. https://hostname.com/image.png",
+                    "icon": "sicon-image",
+                    "value": null,
+                    "required": true
+                }
+            ]
         }
     ],
     "support_url": null,
