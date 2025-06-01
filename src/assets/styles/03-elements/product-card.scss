@@ -1,11 +1,27 @@
 .s-product-card {
-    &-entry {}
+    &-entry {
+        &:hover{
+             .product-add-to-card{
+                opacity: 1;
+                transform: translateY(-100%);
+                border-radius: 0;
+            }
+        }
+        
+
+img.s-product-card-image-cover.lazy.loaded:hover {
+    scale: 1.1;
+    }
 
     &-image {
         &::before {
             font-family: "sallaicons";
             content: "\ec1f" !important;
         }
+        .s-product-card-image-cover{
+            
+        }
+        
     }
 
     &-vertical {}
@@ -33,7 +49,20 @@
 
         &-sub {}
 
-        &-footer {}
+        &-footer {
+            .product-add-to-card {
+                position: absolute !important;
+                right: 0;
+                top: 0;
+                border-radius: 0;
+        
+                opacity: 0;
+
+                
+                transition: opacity 0.3s ease, transform 0.3s ease;
+            }
+        
+                }
 
         &-title {}
 
@@ -68,3 +97,7 @@
     }
 
     &-donation-input {} }
+
+
+
+
