@@ -4,13 +4,9 @@
              .product-add-to-card{
                 opacity: 1;
                 transform: translateY(-100%);
-                border-radius: 0;
             }
         }
-        
 
-img.s-product-card-image-cover.lazy.loaded:hover {
-    scale: 1.1;
     }
 
     &-image {
@@ -19,7 +15,7 @@ img.s-product-card-image-cover.lazy.loaded:hover {
             content: "\ec1f" !important;
         }
         .s-product-card-image-cover{
-            
+            transform: scale(1.1);
         }
         
     }
@@ -47,7 +43,12 @@ img.s-product-card-image-cover.lazy.loaded:hover {
     &-content {
         &-main {}
 
-        &-sub {}
+        &-sub {
+                .s-product-card-price{
+                    color: #F39C9C;
+                    font-size: 20px;
+
+                }}
 
         &-footer {
             .product-add-to-card {
@@ -58,7 +59,7 @@ img.s-product-card-image-cover.lazy.loaded:hover {
         
                 opacity: 0;
 
-                
+          
                 transition: opacity 0.3s ease, transform 0.3s ease;
             }
         

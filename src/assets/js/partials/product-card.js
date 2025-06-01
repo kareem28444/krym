@@ -165,10 +165,10 @@ class ProductCard extends HTMLElement {
 
         <div class="s-product-card-content-main ${this.isSpecial ? 's-product-card-content-extra-padding' : ''}">
           <h5 style="color:#008698;">ملابس شتوية</h5>
-          <h3 style="font-size: 1.2rem" class="s-product-card-content-title">
-            <a href="${this.product?.url}">${this.product?.name}</a>
+          <h3 class="s-product-card-content-title">
+            <a style="font-size: 1.2rem" href="${this.product?.url}">${this.product?.name}</a>
           </h3>
-          ${this.product?.subtitle && !this.minimal ? `<p class="s-product-card-content-subtitle opacity-80">${this.product?.subtitle}</p>` : ``}
+          ${this.product?.subtitle && !this.minimal ? `<p style="color:#F39C9C" class="s-product-card-content-subtitle opacity-80">${this.product?.subtitle}</p>` : ``}
         </div>
 
         ${this.product?.donation && !this.minimal && !this.fullImage ? `
@@ -215,7 +215,7 @@ class ProductCard extends HTMLElement {
             <salla-add-product-button fill="outline" width="wide"
               product-id="${this.product.id}"
               product-status="${this.product.status}"
-              class="product"
+              class="product-add-to-card"
               product-type="${this.product.type}">
               ${this.product.status == 'sale' ? 
                   `<i class="text-base sicon-${ this.product.type == 'booking' ? 'calendar-time' : 'shopping-bag'}"></i>` : ``}
