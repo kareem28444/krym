@@ -1575,6 +1575,131 @@
                     "required": true
                 }
             ]
+        },
+        {
+            "key": "f73cdd9a-34c8-45a3-925f-19d85178e011",
+            "title": "احدث المقالات",
+            "icon": "sicon-store",
+            "path": "home.latest",
+            "fields": [
+                {
+                    "id": "latest_main_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الرئيسي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "احدث المقالات",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "latest_sub_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "النص الفرعي",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "تسوق أحدث المنتجات المميزة المضافة جديد",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "latest_button",
+                    "type": "string",
+                    "format": "text",
+                    "label": "زر عرض الكل",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Placeholder text ..",
+                    "icon": "sicon-format-text-alt",
+                    "value": "عرض الكل  >",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": "2",
+                    "maxLength": "200"
+                },
+                {
+                    "id": "latest_collection",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "Collection",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "latest_collection.latest_collection_image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "الصورة",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
+                            "id": "latest_collection.latest_date_collection_text",
+                            "type": "string",
+                            "format": "text",
+                            "label": "تاريخ الصورة",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": "1/6/2025 م",
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        },
+                        {
+                            "id": "latest_collection.latest_collection_main_text",
+                            "type": "string",
+                            "format": "text",
+                            "label": "نص الصورة الرئيسي",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": "أحدث صيحات الموضة للاطفال",
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        },
+                        {
+                            "id": "latest_collection.latest_collectin_sub_text",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الوصف",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": "سنستكشف أسرار اختيار ملابس الأطفال المثالية التي تجمع بين الأناقة والراحة. سنستعرض العوامل التي يجب مراعاتها عند شراء ملابس الأطفال",
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "2",
+                            "maxLength": "200"
+                        }
+                    ],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": "6"
+                }
+            ]
         }
     ],
     "support_url": null,
