@@ -135,8 +135,11 @@ class ProductCard extends HTMLElement {
     this.isInWishlist = !salla.config.isGuest() && salla.storage.get('salla::wishlist', []).includes(this.product.id);
 
     this.innerHTML = `
-      <div class="${!this.fullImage ? 's-product-card-image' : 's-product-card-image-full'}">
-        <a href="${this.product?.url}">
+
+      <div class="relative  ${!this.fullImage ? 's-product-card-image' : 's-product-card-image-full'}">
+      
+      <div class="product-card-overlay " >
+      <a href="${this.product?.url}">
           <img class="s-product-card-image-${salla.url.is_placeholder(this.product?.image?.url)
             ? 'contain'
             : this.fitImageHeight
@@ -150,6 +153,8 @@ class ProductCard extends HTMLElement {
         </a>
         ${this.fullImage ? `<a href="${this.product?.url}" aria-label=${this.product.name} class="s-product-card-overlay"></a>`:''}
       </div>
+            
+        </div>
       <div class="s-product-card-content">
         ${this.isSpecial && this.product?.quantity ? `
           <div class="s-product-card-content-pie">

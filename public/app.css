@@ -4741,18 +4741,24 @@ input[type=radio].sr-only:checked ~ div.radio-images__badge {
 .radio-images input[type=radio]:disabled + label {
   opacity: 0.45;
 }
+.s-product-card-entry .s-product-card-image img.loaded {
+  transition: all 0.3s ease;
+}
+.s-product-card-entry:hover .s-button-btn {
+  opacity: 1;
+}
 .s-product-card-entry:hover .product-add-to-card {
   opacity: 1;
-  transform: translateY(-100%);
+  transform: translateY(-99%);
+}
+.s-product-card-entry:hover .s-product-card-image img.loaded {
+  transform: scale(1.2);
 }
 .s-product-card-image::before {
   content: "\ec1f" !important;
 }
 .s-product-card-image::before {
   font-family: "sallaicons";
-}
-.s-product-card-image .s-product-card-image-cover {
-  transform: scale(1.1);
 }
 .s-product-card-content-sub .s-product-card-price {
   color: #F39C9C;
@@ -4767,6 +4773,16 @@ input[type=radio].sr-only:checked ~ div.radio-images__badge {
   border-radius: 0;
   opacity: 0;
   transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.s-product-card-content-footer .s-button-btn,
+.s-product-card-content-footer .s-price-range-number-input {
+  border-radius: 0 !important;
+}
+.s-product-card-content-footer .s-button-btn,
+.s-product-card-content-footer .s-price-range-number-input {
+  background-color: #ffff9d;
+  border: none;
+  color: #247f24;
 }
 .s-product-card-content-pie-svg circle {
   transition: stroke-dashoffset 1s linear;
@@ -4786,6 +4802,19 @@ input[type=radio].sr-only:checked ~ div.radio-images__badge {
 .s-product-card-content-pie-svg-bar {
   stroke-dasharray: 100 100;
   stroke-dashoffset: 100;
+}
+.product-card-overlay {
+  display: none;
+}
+.s-product-card-image:hover .product-card-overlay {
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.7);
 }
 /* Top Nav */
 .top-navbar{display:flex;min-height:48px;padding-top:0.5rem;padding-bottom:0.5rem}
@@ -6376,7 +6405,7 @@ section .container {
 .swiper.s-slider-container.swiper-initialized.swiper-horizontal.swiper-pointer-events.swiper-rtl.swiper-backface-hidden {
   padding: 30px 0px !important;
 }
-.swiper-slide.swiper-slide-active {
+div#swiper-wrapper-8c2252287a10a9a53 .swiper-slide.swiper-slide-active {
   transform: scale(1.2) !important;
 }
 .s-slider-v-centered .s-slider-block__title-nav {

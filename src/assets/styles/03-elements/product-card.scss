@@ -1,10 +1,19 @@
 .s-product-card {
     &-entry {
+        .s-product-card-image img.loaded {
+                transition: all 0.3s ease;
+            }
         &:hover{
+            .s-button-btn{
+                opacity: 1;
+            }
              .product-add-to-card{
                 opacity: 1;
-                transform: translateY(-100%);
+                transform: translateY(-99%);
             }
+                        .s-product-card-image img.loaded {
+                            transform: scale(1.2);
+                        }
         }
 
     }
@@ -14,9 +23,8 @@
             font-family: "sallaicons";
             content: "\ec1f" !important;
         }
-        .s-product-card-image-cover{
-            transform: scale(1.1);
-        }
+
+
         
     }
 
@@ -41,6 +49,7 @@
     &-wishlist-btn {}
 
     &-content {
+
         &-main {}
 
         &-sub {
@@ -51,6 +60,7 @@
                 }}
 
         &-footer {
+
             .product-add-to-card {
                 position: absolute !important;
                 right: 0;
@@ -62,6 +72,12 @@
           
                 transition: opacity 0.3s ease, transform 0.3s ease;
             }
+                        .s-button-btn,
+                        .s-price-range-number-input {
+                            border-radius: 0 !important;  
+                            background-color: #ffff9d;
+                                border: none;
+                                color: #247f24;}
         
                 }
 
@@ -99,6 +115,17 @@
 
     &-donation-input {} }
 
+        .product-card-overlay {
+            display: none;
+        }
 
-
-
+                .s-product-card-image:hover .product-card-overlay {
+                    display: block;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    z-index: 100;
+                    background: rgba(0, 0, 0, 0.7);
+                }
